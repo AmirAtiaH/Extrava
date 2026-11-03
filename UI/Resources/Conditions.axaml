@@ -1,0 +1,32 @@
+<ResourceDictionary
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:e="using:Extrava.XAML">
+
+    <!-- Orientation States -->
+    <e:eq x:Key="IsPortrait" Lhs="{e:rh}" Rhs="{e:rmax}" />
+    <e:eq x:Key="IsLandscape" Lhs="{e:rw}" Rhs="{e:rmax}" />
+
+    <!-- Device Scale States  -->
+    <e:lt x:Key="IsMobile" Lhs="{e:rmin 100}" Rhs="600" />
+    <e:and x:Key="IsTablet" Lhs="{e:gte {e:rmin 100}, 600}" Rhs="{e:lt {e:rmin 100}, 1024}" />
+    <e:gte x:Key="IsLaptop" Lhs="{e:rmin 100}" Rhs="1024" />
+
+    <!-- Width Scale States  -->
+    <e:lt x:Key="IsMobileWidth" Lhs="{e:rw 100}" Rhs="600" />
+    <e:and x:Key="IsTabletWidth" Lhs="{e:gte {e:rw 100}, 600}" Rhs="{e:lt {e:rw 100}, 1024}" />
+    <e:gte x:Key="IsLaptopWidth" Lhs="{e:rw 100}" Rhs="1024" />
+
+    <!-- Mobile Combinations -->
+    <e:and x:Key="IsMobilePortrait" Lhs="{e:dyn IsMobile}" Rhs="{e:dyn IsPortrait}" />
+    <e:and x:Key="IsMobileLandscape" Lhs="{e:dyn IsMobile}" Rhs="{e:dyn IsLandscape}" />
+
+    <!-- Tablet Combinations -->
+    <e:and x:Key="IsTabletPortrait" Lhs="{e:dyn IsTablet}" Rhs="{e:dyn IsPortrait}" />
+    <e:and x:Key="IsTabletLandscape" Lhs="{e:dyn IsTablet}" Rhs="{e:dyn IsLandscape}" />
+
+    <!-- Laptop Combinations -->
+    <e:and x:Key="IsLaptopPortrait" Lhs="{e:dyn IsLaptop}" Rhs="{e:dyn IsPortrait}" />
+    <e:and x:Key="IsLaptopLandscape" Lhs="{e:dyn IsLaptop}" Rhs="{e:dyn IsLandscape}" />
+
+</ResourceDictionary>

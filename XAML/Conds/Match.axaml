@@ -1,0 +1,55 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:e="using:Extrava.XAML">
+
+  <Design.PreviewWith>
+    <Border Padding="16" Width="360">
+      <e:Match Value="75">
+        <e:Case When="{e:lt 30}">
+          <Border Height="48" Background="#B0413E">
+            <TextBlock Text="lt 30" Foreground="White"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+        </e:Case>
+        <e:Case When="{e:and {e:gte 30}, {e:lt 60}}">
+          <Border Height="48" Background="#3E7CB1">
+            <TextBlock Text="gte 30 and lt 60" Foreground="White"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+        </e:Case>
+        <e:Else>
+          <Border Height="48" Background="#4E8B6F">
+            <TextBlock Text="else" Foreground="White"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+        </e:Else>
+      </e:Match>
+    </Border>
+  </Design.PreviewWith>
+
+  <ControlTheme x:Key="{x:Type e:Match}" TargetType="e:Match">
+    <Setter Property="Template">
+      <ControlTemplate>
+        <ContentPresenter Content="{TemplateBinding SelectedCase}" />
+      </ControlTemplate>
+    </Setter>
+  </ControlTheme>
+
+  <ControlTheme x:Key="{x:Type e:Case}" TargetType="e:Case">
+    <Setter Property="Template">
+      <ControlTemplate>
+        <ContentPresenter Content="{TemplateBinding Content}"
+                          ContentTemplate="{TemplateBinding ContentTemplate}" />
+      </ControlTemplate>
+    </Setter>
+  </ControlTheme>
+
+  <ControlTheme x:Key="{x:Type e:Else}" TargetType="e:Else">
+    <Setter Property="Template">
+      <ControlTemplate>
+        <ContentPresenter Content="{TemplateBinding Content}"
+                          ContentTemplate="{TemplateBinding ContentTemplate}" />
+      </ControlTemplate>
+    </Setter>
+  </ControlTheme>
+</ResourceDictionary>

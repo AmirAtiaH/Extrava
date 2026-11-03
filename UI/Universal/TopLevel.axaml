@@ -1,0 +1,19 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:e="using:Extrava.XAML">
+  <Design.PreviewWith>
+    <Grid>
+      <Border Padding="20">
+        <StackPanel Spacing="10">
+          <Button Content="Button1" FontFamily="{e:sta Poppins}" />
+          <Button Content="Button2" FontSize="{e:nem}" />
+        </StackPanel>
+      </Border>
+    </Grid>
+  </Design.PreviewWith>
+
+  <Style Selector=":is(TopLevel)">
+    <Setter Property="FontFamily" Value="{e:sta Poppins}" />
+    <Setter Property="FontSize" Value="{e:rem}" />
+  </Style>
+</Styles>

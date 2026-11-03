@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "l/bROyoVqsI=",
+  "success": true,
+  "projectFilePath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia\\12.1.2\\avalonia.12.1.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.buildservices\\11.3.2\\avalonia.buildservices.11.3.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.remote.protocol\\12.1.2\\avalonia.remote.protocol.12.1.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\microcom.runtime\\0.11.6\\microcom.runtime.0.11.6.nupkg.sha512"
+  ],
+  "logs": []
+}
