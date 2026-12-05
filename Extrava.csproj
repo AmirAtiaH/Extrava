@@ -4,7 +4,24 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+
+    <!-- Package -->
+    <Version>0.1.0</Version>
+    <Description>Responsive XAML for Avalonia: rem/em units, vw/vh window units, clamp/min/max value operators, media-query-style conditions and a Match/Case/Else switch — all as markup extensions.</Description>
+    <Authors>Extrava contributors</Authors>
+    <PackageTags>avalonia;xaml;responsive;css;units;markup;fluent</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Doc comments are IntelliSense help, not an enforced contract yet. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Avalonia" />
@@ -12,7 +29,18 @@
 
   <ItemGroup>
     <AvaloniaResource Include="UI\Assets\**" />
-    <AvaloniaResource Include="XAML\Conds\Match.axaml" />
+  </ItemGroup>
+
+  <!-- The library project sits at the repo root; keep sibling projects out of its inputs. -->
+  <ItemGroup>
+    <Compile Remove="samples\**" />
+    <Compile Remove="tests\**" />
+    <AvaloniaXaml Remove="samples\**" />
+    <AvaloniaXaml Remove="tests\**" />
+    <AvaloniaResource Remove="samples\**" />
+    <AvaloniaResource Remove="tests\**" />
+    <None Remove="samples\**" />
+    <None Remove="tests\**" />
   </ItemGroup>
 
 </Project>

@@ -69,7 +69,57 @@ public partial class Presenter : Panel
 
     private void OnContentChanged(object? sender, NotifyCollectionChangedEventArgs e)
     {
+        // Single adds/removes next to existing items are applied in place — a full rebuild
+        // on every change would make loading n items one-by-one (as XAML does) O(n²).
+        if (e.Action == NotifyCollectionChangedAction.Add && TryInsert(e))
+            return;
+        if (e.Action == NotifyCollectionChangedAction.Remove && TryRemove(e))
+            return;
+
         RefreshContent();
+    }
+
+    /// <summary>Inserts one added item beside its neighbors without rebuilding the rest.</summary>
+    private bool TryInsert(NotifyCollectionChangedEventArgs e)
+    {
+        // Batch adds, or the first item / an empty state — the slow path keeps the
+        // layout-slot handling correct there.
+        if (e.NewItems is not { Count: 1 } || _insertedItems.Count == 0)
+            return false;
+
+        var index = e.NewStartingIndex;
+        if (index < 0 || index > _insertedItems.Count)
+            return false;
+
+        var parent = _insertedItems[0].Parent;
+        var neighbor = _insertedItems[index == 0 ? 0 : index - 1].Child;
+        var at = parent.Children.IndexOf(neighbor);
+        if (at < 0)
+            return false; // stale — rebuild
+
+        var control = CreateControl(e.NewItems[0]!);
+        parent.Children.Insert(index == 0 ? at : at + 1, control);
+        _insertedItems.Insert(index, (parent, control));
+        return true;
+    }
+
+    /// <summary>Removes one removed item without rebuilding the rest.</summary>
+    private bool TryRemove(NotifyCollectionChangedEventArgs e)
+    {
+        // Removing the last item must restore the layout's slot — the slow path does that.
+        if (e.OldItems is not { Count: 1 } || _insertedItems.Count <= 1)
+            return false;
+
+        var index = e.OldStartingIndex;
+        if (index < 0 || index >= _insertedItems.Count)
+            return false;
+
+        var (parent, control) = _insertedItems[index];
+        if (!parent.Children.Remove(control))
+            return false; // stale — rebuild
+
+        _insertedItems.RemoveAt(index);
+        return true;
     }
 
     private void SetLayout(Panel? layout)
@@ -113,10 +163,21 @@ public partial class Presenter : Panel
             if (Content.Count == 0)
                 return;
 
-            _slotParent.Children.Remove(_contentSlot);
-            _slotReplaced = true;
-            InsertContent(_slotParent, _slotIndex);
-            return;
+            // Re-locate the slot index in case the layout's children changed since the
+            // slot was found; if the slot itself was removed, fall back to appending.
+            _slotIndex = _slotParent.Children.IndexOf(_contentSlot);
+            if (_slotIndex < 0)
+            {
+                _slotParent = null;
+                _contentSlot = null;
+            }
+            else
+            {
+                _slotParent.Children.Remove(_contentSlot);
+                _slotReplaced = true;
+                InsertContent(_slotParent, _slotIndex);
+                return;
+            }
         }
 
         InsertContent(_activeLayout, _activeLayout.Children.Count);

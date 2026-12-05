@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj": {}
+    "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj": {}
   },
   "projects": {
-    "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj": {
-      "version": "1.0.0",
+    "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj": {
+      "version": "0.1.0",
       "restore": {
-        "projectUniqueName": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
+        "projectUniqueName": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
         "projectName": "Extrava",
-        "projectPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
+        "projectPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
         "packagesPath": "C:\\Users\\amirg\\.nuget\\packages\\",
-        "outputPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\obj\\",
+        "outputPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "configFilePaths": [
@@ -49,21 +49,17 @@
           "dependencies": {
             "Avalonia": {
               "target": "Package",
-              "version": "[12.1.2, )",
+              "version": "[12.2.1, )",
               "versionCentrallyManaged": true
             }
           },
           "centralPackageVersions": {
-            "Avalonia": "12.1.2",
-            "Avalonia.Android": "12.1.2",
-            "Avalonia.Browser": "12.1.2",
-            "Avalonia.Desktop": "12.1.2",
-            "Avalonia.Fonts.Inter": "12.1.2",
-            "Avalonia.iOS": "12.1.2",
-            "Avalonia.Themes.Fluent": "12.1.2",
-            "AvaloniaUI.DiagnosticsSupport": "2.2.3",
-            "CommunityToolkit.Mvvm": "8.4.2",
-            "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.15"
+            "Avalonia": "12.2.1",
+            "Avalonia.Desktop": "12.2.1",
+            "Avalonia.Headless.XUnit": "12.2.1",
+            "Microsoft.NET.Test.Sdk": "17.14.0",
+            "xunit": "2.9.3",
+            "xunit.runner.visualstudio": "2.8.2"
           },
           "imports": [
             "net461",

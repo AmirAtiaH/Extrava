@@ -1,0 +1,18 @@
+<StackPanel xmlns="https://github.com/avaloniaui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:e="using:Extrava.XAML">
+
+  <!-- clamp: val limited to [min, max] — the fluid-typography pattern -->
+  <Border x:Name="Clamped" Width="{e:clamp 100, {e:rw 60}, 400}" />
+
+  <!-- min / max over a live unit and a constant -->
+  <Border x:Name="Min" Width="{e:min {e:rw 60}, 300}" />
+  <Border x:Name="Max" Width="{e:max {e:rw 30}, 200}" />
+
+  <!-- all-constant operands fold into a plain number -->
+  <Border x:Name="Constant" Width="{e:min 300, 500}" />
+
+  <!-- fluid font size, following the window height -->
+  <TextBlock x:Name="Fluid" FontSize="{e:clamp 10, {e:rh 5}, 40}" />
+
+</StackPanel>

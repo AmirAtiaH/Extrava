@@ -1,0 +1,20 @@
+## .NET
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+
+## Build outputs
+TestResults/
+[Ll]og/
+[Ll]ogs/

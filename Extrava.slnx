@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Extrava.Demo/Extrava.Demo.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Extrava.Tests/Extrava.Tests.csproj" />
+  </Folder>
+  <Project Path="Extrava.csproj" />
+</Solution>

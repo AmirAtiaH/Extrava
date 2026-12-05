@@ -1,0 +1,30 @@
+<Panel xmlns="https://github.com/avaloniaui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+       xmlns:e="using:Extrava.XAML">
+
+  <!-- Pattern A: shared Value as the subject every operator inherits -->
+  <e:Match x:Name="SubjectMatch" Value="75">
+    <e:Case x:Name="SubjectRange" Content="range"
+            When="{e:and {e:lt 1024}, {e:gte 600}}" />
+    <e:Case x:Name="SubjectMobile" Content="mobile" When="{e:lt 600}" />
+    <e:Else Content="none" />
+  </e:Match>
+
+  <!-- Variadic and: three operands in one extension -->
+  <e:Match x:Name="VariadicMatch" Value="75">
+    <e:Case x:Name="VariadicCase" Content="in-range"
+            When="{e:and {e:gte 30}, {e:lt 90}, {e:neq 42}}" />
+    <e:Else Content="out" />
+  </e:Match>
+
+  <!-- Pattern B: self-contained conditions, no Value at all; follows the window -->
+  <e:Match x:Name="SelfMatch">
+    <e:Case x:Name="SelfMobile" Content="mobile"
+            When="{e:lt {e:rw 100}, 600}" />
+    <e:Else Content="desktop" />
+  </e:Match>
+
+  <!-- Standalone operator on a bool property -->
+  <Border x:Name="MobileBanner" IsVisible="{e:lt {e:rw 100}, 600}" />
+
+</Panel>

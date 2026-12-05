@@ -1,0 +1,85 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:e="using:Extrava.XAML"
+        xmlns:local="using:Extrava.Demo"
+        Title="Extrava Demo"
+        Width="900" Height="640"
+        Background="#25313D">
+
+  <ScrollViewer>
+    <StackPanel Spacing="24" Margin="32">
+
+      <!-- Title scaled with rem: 1.5 x the theme's root font size -->
+      <TextBlock Text="Extrava Demo"
+                 Foreground="White"
+                 FontSize="{e:rem 1.5}"
+                 FontWeight="Bold" />
+
+      <!-- Responsive breakpoint switch: resizes with the window (Match + e:rw conditions) -->
+      <local:Breakpoints />
+
+      <!-- Dynamic device-state conditions from the theme, as live bools -->
+      <StackPanel Spacing="8">
+        <TextBlock Text="Device state (resizes with the window)" Foreground="White" />
+        <StackPanel Orientation="Horizontal" Spacing="12">
+          <Border Background="#2B4C6F" Padding="{e:rem .75, .35}" CornerRadius="{e:rem .2}"
+                  IsVisible="{e:dyn IsMobile}">
+            <TextBlock Text="Mobile" Foreground="White" />
+          </Border>
+          <Border Background="#3E7CB1" Padding="{e:rem .75, .35}" CornerRadius="{e:rem .2}"
+                  IsVisible="{e:dyn IsTablet}">
+            <TextBlock Text="Tablet" Foreground="White" />
+          </Border>
+          <Border Background="#4E8B6F" Padding="{e:rem .75, .35}" CornerRadius="{e:rem .2}"
+                  IsVisible="{e:dyn IsLaptop}">
+            <TextBlock Text="Laptop" Foreground="White" />
+          </Border>
+        </StackPanel>
+      </StackPanel>
+
+      <!-- Conditions in style setters: the value is instanced per styled control -->
+      <StackPanel Spacing="8">
+        <TextBlock Text="Style setter condition (resizes with the window)" Foreground="White" />
+        <StackPanel.Styles>
+          <Style Selector="Border.narrow">
+            <Setter Property="IsVisible" Value="{e:lt {e:rw 100}, 700}" />
+          </Style>
+        </StackPanel.Styles>
+        <Border Background="#7C5CB1" Padding="{e:rem .75, .35}" CornerRadius="{e:rem .2}"
+                Classes="narrow">
+          <TextBlock Text="Window narrower than 700px (style setter)" Foreground="White" />
+        </Border>
+      </StackPanel>
+
+      <!-- em scaling: sizes relative to the inherited font size -->
+      <StackPanel Spacing="8" TextElement.FontSize="20">
+        <TextBlock Text="em scaling (parent font = 20px)" Foreground="White" FontSize="{e:nem .7}" />
+        <Button Content="Padding scales with em" Padding="{e:nem 1, .4}" />
+        <Button Content="Font scales with em" FontSize="{e:nem .8}" />
+      </StackPanel>
+
+      <!-- vw / vh units -->
+      <StackPanel Spacing="8">
+        <TextBlock Text="Responsive units" Foreground="White" />
+        <Border Background="#3E7CB1" Height="{e:rh 8}" CornerRadius="{e:rem .15}" />
+        <Border Background="#B0413E" Width="{e:rw 33}" Height="12" CornerRadius="{e:rem .15}"
+                HorizontalAlignment="Left" />
+      </StackPanel>
+
+      <!-- clamp / min / max value operators -->
+      <StackPanel Spacing="8">
+        <TextBlock Text="Value operators (resize the window)" Foreground="White"
+                   FontSize="{e:clamp 12, {e:rw 2.5}, 32}" />
+        <Border Background="#B07C3E" Width="{e:min {e:rw 60}, 300}" Height="12"
+                CornerRadius="{e:rem .15}" HorizontalAlignment="Left" />
+      </StackPanel>
+
+      <!-- TextBox with the wired-up control theme -->
+      <StackPanel Spacing="8">
+        <TextBlock Text="TextBox" Foreground="White" />
+        <TextBox PlaceholderText="Type here..." />
+      </StackPanel>
+
+    </StackPanel>
+  </ScrollViewer>
+</Window>

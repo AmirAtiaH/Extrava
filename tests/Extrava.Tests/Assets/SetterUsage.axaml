@@ -1,0 +1,27 @@
+<Panel xmlns="https://github.com/avaloniaui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+       xmlns:e="using:Extrava.XAML">
+
+  <Panel.Styles>
+    <!-- Self-contained condition in a setter: {e:rw} resolves against the styled control -->
+    <Style Selector="Border.flagged">
+      <Setter Property="IsVisible" Value="{e:lt {e:rw 100}, 600}" />
+    </Style>
+
+    <!-- Resource condition in a setter -->
+    <Style Selector="Border.device">
+      <Setter Property="IsVisible" Value="{e:dyn IsMobile}" />
+    </Style>
+
+    <!-- Subject-less operator: setters have no subject, so it stays unsatisfied -->
+    <Style Selector="Border.subjectless">
+      <Setter Property="IsVisible" Value="{e:lt 600}" />
+    </Style>
+  </Panel.Styles>
+
+  <Border x:Name="FlaggedOne" Classes="flagged" />
+  <Border x:Name="FlaggedTwo" Classes="flagged" />
+  <Border x:Name="MobileOnly" Classes="device" />
+  <Border x:Name="Subjectless" Classes="subjectless" />
+
+</Panel>

@@ -2,12 +2,12 @@
   "version": 4,
   "targets": {
     "net10.0": {
-      "Avalonia/12.1.2": {
+      "Avalonia/12.2.1": {
         "type": "package",
         "dependencies": {
-          "Avalonia.BuildServices": "11.3.2",
-          "Avalonia.Remote.Protocol": "12.1.2",
-          "MicroCom.Runtime": "0.11.6"
+          "Avalonia.BuildServices": "12.0.0",
+          "Avalonia.Remote.Protocol": "12.2.1",
+          "MicroCom.Runtime": "0.11.7"
         },
         "compile": {
           "ref/net10.0/Avalonia.Base.dll": {
@@ -84,13 +84,13 @@
           "buildTransitive/Avalonia.targets": {}
         }
       },
-      "Avalonia.BuildServices/11.3.2": {
+      "Avalonia.BuildServices/12.0.0": {
         "type": "package",
         "build": {
           "buildTransitive/Avalonia.BuildServices.targets": {}
         }
       },
-      "Avalonia.Remote.Protocol/12.1.2": {
+      "Avalonia.Remote.Protocol/12.2.1": {
         "type": "package",
         "compile": {
           "lib/net10.0/Avalonia.Remote.Protocol.dll": {
@@ -103,7 +103,7 @@
           }
         }
       },
-      "MicroCom.Runtime/0.11.6": {
+      "MicroCom.Runtime/0.11.7": {
         "type": "package",
         "compile": {
           "lib/net8.0/MicroCom.Runtime.dll": {}
@@ -115,21 +115,20 @@
     }
   },
   "libraries": {
-    "Avalonia/12.1.2": {
-      "sha512": "GHSe4qxjbqqxB570xuB4KtoD+Qhk3uKXJUXbelGYhGz/ti8xEoL7e5DGun8hcsXHondszPPBEdcC68szw7vUKg==",
+    "Avalonia/12.2.1": {
+      "sha512": "3OeS94XuqNelXFQSQ4Sl/0P7QMdrTQtjINvoddPF8AEDCeNlN8M9Mu3q0KSPSc6xev51xv6g+HlrHfc3hp4ArA==",
       "type": "package",
-      "path": "avalonia/12.1.2",
+      "path": "avalonia/12.2.1",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
-        "Icon.png",
         "_manifest/cyclonedx/bom.cdx.json",
         "analyzers/dotnet/cs/Avalonia.Analyzers.CSharp.dll",
         "analyzers/dotnet/cs/Avalonia.Analyzers.CodeFixes.CSharp.dll",
         "analyzers/dotnet/cs/Avalonia.Analyzers.VisualBasic.dll",
         "analyzers/dotnet/cs/Avalonia.Generators.dll",
-        "avalonia.12.1.2.nupkg.sha512",
+        "avalonia.12.2.1.nupkg.sha512",
         "avalonia.nuspec",
         "build/Avalonia.Generators.props",
         "build/Avalonia.props",
@@ -150,6 +149,7 @@
         "buildTransitive/AvaloniaPrivateApis.targets",
         "buildTransitive/AvaloniaRules.Project.xml",
         "buildTransitive/AvaloniaSingleProject.targets",
+        "icon.png",
         "lib/net10.0/Avalonia.Base.dll",
         "lib/net10.0/Avalonia.Base.xml",
         "lib/net10.0/Avalonia.Controls.dll",
@@ -243,17 +243,18 @@
         "tools/netstandard2.0/Avalonia.Build.Tasks.dll"
       ]
     },
-    "Avalonia.BuildServices/11.3.2": {
-      "sha512": "qHDToxto1e3hci5YqbG9n0Ty8mlp3zBUN5wT66wKqaDVzXyQ0do3EnRILd4Ke9jpvsktaPpgE0YjEk7hornryQ==",
+    "Avalonia.BuildServices/12.0.0": {
+      "sha512": "mHSNmYzSl5TyclIJYDGqygGTTIf6tWOTr0ugKZ76kgRJT65JjmaWyzCB+tfVDVAIgMqpGY2hhQmkBM4rebqf4Q==",
       "type": "package",
-      "path": "avalonia.buildservices/11.3.2",
+      "path": "avalonia.buildservices/12.0.0",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
         "README.md",
-        "avalonia.buildservices.11.3.2.nupkg.sha512",
+        "_manifest/cyclonedx/bom.cdx.json",
+        "avalonia.buildservices.12.0.0.nupkg.sha512",
         "avalonia.buildservices.nuspec",
         "build/Avalonia.BuildServices.targets",
         "buildTransitive/Avalonia.BuildServices.targets",
@@ -262,17 +263,17 @@
         "tools/netstandard2.0/runtimeconfig.json"
       ]
     },
-    "Avalonia.Remote.Protocol/12.1.2": {
-      "sha512": "DdLTe9xKXxxfRcXmUw1trXZpBpz1YiZYWXx0DfMVPFAnkCszKsHLi67kaZfGJqtfQq2EySKd2qgRYX2QYkSxcg==",
+    "Avalonia.Remote.Protocol/12.2.1": {
+      "sha512": "WhPe2SUMWr04Pn8DSalcrPbU7dUDEckoTA5tzrylL9rzj0Dn+gpVyD5t5jUqpcwn1f4mRtwlHzx1S1sg9+gTjQ==",
       "type": "package",
-      "path": "avalonia.remote.protocol/12.1.2",
+      "path": "avalonia.remote.protocol/12.2.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
-        "Icon.png",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.remote.protocol.12.1.2.nupkg.sha512",
+        "avalonia.remote.protocol.12.2.1.nupkg.sha512",
         "avalonia.remote.protocol.nuspec",
+        "icon.png",
         "lib/net10.0/Avalonia.Remote.Protocol.dll",
         "lib/net10.0/Avalonia.Remote.Protocol.xml",
         "lib/net8.0/Avalonia.Remote.Protocol.dll",
@@ -281,37 +282,37 @@
         "lib/netstandard2.0/Avalonia.Remote.Protocol.xml"
       ]
     },
-    "MicroCom.Runtime/0.11.6": {
-      "sha512": "NdNWGDiZ6eS/Mf/9+QHR91cj1K7Hy+PX9yrHI/zM7xFYuj9IWT2uxtB6sCHjrnxAeLV9fut1R6zHDUGKX6f9lQ==",
+    "MicroCom.Runtime/0.11.7": {
+      "sha512": "zCwrbHqXE77aR5+fMh+WVDBfnAFSqwsC69pM9iutyuuxGWXAB0KeAhhX7akWsqRcXSbgRNvRsVweXP2zVeVaEg==",
       "type": "package",
-      "path": "microcom.runtime/0.11.6",
+      "path": "microcom.runtime/0.11.7",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "lib/net5.0/MicroCom.Runtime.dll",
         "lib/net8.0/MicroCom.Runtime.dll",
         "lib/netstandard2.0/MicroCom.Runtime.dll",
-        "microcom.runtime.0.11.6.nupkg.sha512",
+        "microcom.runtime.0.11.7.nupkg.sha512",
         "microcom.runtime.nuspec"
       ]
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Avalonia >= 12.1.2"
+      "Avalonia >= 12.2.1"
     ]
   },
   "packageFolders": {
     "C:\\Users\\amirg\\.nuget\\packages\\": {}
   },
   "project": {
-    "version": "1.0.0",
+    "version": "0.1.0",
     "restore": {
-      "projectUniqueName": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
+      "projectUniqueName": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
       "projectName": "Extrava",
-      "projectPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
+      "projectPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
       "packagesPath": "C:\\Users\\amirg\\.nuget\\packages\\",
-      "outputPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\obj\\",
+      "outputPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\obj\\",
       "projectStyle": "PackageReference",
       "centralPackageVersionsManagementEnabled": true,
       "configFilePaths": [
@@ -349,21 +350,17 @@
         "dependencies": {
           "Avalonia": {
             "target": "Package",
-            "version": "[12.1.2, )",
+            "version": "[12.2.1, )",
             "versionCentrallyManaged": true
           }
         },
         "centralPackageVersions": {
-          "Avalonia": "12.1.2",
-          "Avalonia.Android": "12.1.2",
-          "Avalonia.Browser": "12.1.2",
-          "Avalonia.Desktop": "12.1.2",
-          "Avalonia.Fonts.Inter": "12.1.2",
-          "Avalonia.iOS": "12.1.2",
-          "Avalonia.Themes.Fluent": "12.1.2",
-          "AvaloniaUI.DiagnosticsSupport": "2.2.3",
-          "CommunityToolkit.Mvvm": "8.4.2",
-          "Xamarin.AndroidX.Core.SplashScreen": "1.0.1.15"
+          "Avalonia": "12.2.1",
+          "Avalonia.Desktop": "12.2.1",
+          "Avalonia.Headless.XUnit": "12.2.1",
+          "Microsoft.NET.Test.Sdk": "17.14.0",
+          "xunit": "2.9.3",
+          "xunit.runner.visualstudio": "2.8.2"
         },
         "imports": [
           "net461",

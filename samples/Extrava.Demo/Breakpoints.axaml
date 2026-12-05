@@ -1,0 +1,45 @@
+<UserControl
+  x:Class="Extrava.Demo.Breakpoints"
+  xmlns="https://github.com/avaloniaui"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+  xmlns:e="using:Extrava.XAML"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  mc:Ignorable="d"
+  d:DesignHeight="450"
+  d:DesignWidth="800"
+  Background="#25313D"
+  Foreground="White">
+  <DockPanel>
+    <Panel DockPanel.Dock="Top" VerticalAlignment="Top" TextElement.FontSize="{e:rem 2}">
+      <Panel.Styles>
+        <Style Selector="TextBlock">
+          <Setter Property="HorizontalAlignment" Value="Center" />
+          <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+        <Style Selector="Border">
+          <Setter Property="Height" Value="{e:rem 4}" />
+        </Style>
+      </Panel.Styles>
+      <Panel.Resources>
+        <Border x:Key="Mobile" Background="#2B4C6F">
+          <TextBlock Text="Mobile" />
+        </Border>
+        <Border x:Key="Tablet" Background="#3E7CB1">
+          <TextBlock Text="Tablet" />
+        </Border>
+        <Border x:Key="Desktop" Background="#4E8B6F">
+          <TextBlock Text="Desktop" />
+        </Border>
+      </Panel.Resources>
+      <e:Match Value="{e:rw 100}">
+        <e:Case Content="{e:sta Mobile}" When="{e:lt {e:rw 100}, 600}" />
+        <e:Case Content="{e:sta Tablet}" When="{e:lt {e:rw 100}, 1024}"/>
+        <e:Else Content="{e:sta Desktop}"/>
+      </e:Match>
+    </Panel>
+    <Panel>
+      <Button Content="hello World! Click me" />
+    </Panel>
+  </DockPanel>
+</UserControl>
