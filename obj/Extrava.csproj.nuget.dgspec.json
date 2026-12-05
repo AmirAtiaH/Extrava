@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj": {}
+    "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj": {}
   },
   "projects": {
-    "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj": {
+    "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj": {
       "version": "0.1.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
+        "projectUniqueName": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
         "projectName": "Extrava",
-        "projectPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
+        "projectPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
         "packagesPath": "C:\\Users\\amirg\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\obj\\",
+        "outputPath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "configFilePaths": [
@@ -49,14 +49,14 @@
           "dependencies": {
             "Avalonia": {
               "target": "Package",
-              "version": "[12.2.1, )",
+              "version": "[12.1.2, )",
               "versionCentrallyManaged": true
             }
           },
           "centralPackageVersions": {
-            "Avalonia": "12.2.1",
-            "Avalonia.Desktop": "12.2.1",
-            "Avalonia.Headless.XUnit": "12.2.1",
+            "Avalonia": "12.1.2",
+            "Avalonia.Desktop": "12.1.2",
+            "Avalonia.Headless.XUnit": "12.1.2",
             "Microsoft.NET.Test.Sdk": "17.14.0",
             "xunit": "2.9.3",
             "xunit.runner.visualstudio": "2.8.2"

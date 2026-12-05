@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "ottzzolwkHg=",
+  "dgSpecHash": "e4ed5sW5fHM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\amirg\\Downloads\\Extrava(3)\\Extrava.csproj",
+  "projectFilePath": "H:\\Projects\\Nex\\StaffUI\\Extrava\\Extrava.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\amirg\\.nuget\\packages\\avalonia\\12.2.1\\avalonia.12.2.1.nupkg.sha512",
-    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.buildservices\\12.0.0\\avalonia.buildservices.12.0.0.nupkg.sha512",
-    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.remote.protocol\\12.2.1\\avalonia.remote.protocol.12.2.1.nupkg.sha512",
-    "C:\\Users\\amirg\\.nuget\\packages\\microcom.runtime\\0.11.7\\microcom.runtime.0.11.7.nupkg.sha512"
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia\\12.1.2\\avalonia.12.1.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.buildservices\\11.3.2\\avalonia.buildservices.11.3.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\avalonia.remote.protocol\\12.1.2\\avalonia.remote.protocol.12.1.2.nupkg.sha512",
+    "C:\\Users\\amirg\\.nuget\\packages\\microcom.runtime\\0.11.6\\microcom.runtime.0.11.6.nupkg.sha512"
   ],
   "logs": []
 }

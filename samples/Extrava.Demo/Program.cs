@@ -11,5 +11,5 @@ public static class Program
         BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
 
     public static AppBuilder BuildAvaloniaApp() =>
-        AppBuilder.Configure<App>();
+        AppBuilder.Configure<App>().UsePlatformDetect();
 }

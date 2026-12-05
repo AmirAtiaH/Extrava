@@ -6,11 +6,10 @@ build_property.AvaloniaNameGeneratorFilterByPath = *
 build_property.AvaloniaNameGeneratorFilterByNamespace = *
 build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
 build_property.AvaloniaNameGeneratorAttachDevTools = true
-build_property.AvaloniaPropertyGeneratorIsEnabled = true
 build_property.AvaloniaUseCompiledBindingsByDefault = true
-build_property.AvaloniaMainPackageVersion = 12.2.1
-build_property.AvaloniaPreviewerNetCoreToolPath = C:\Users\amirg\.nuget\packages\avalonia\12.2.1\buildTransitive\\..\tools\net8.0\designer\Avalonia.Designer.HostApp.dll
-build_property.AvaloniaResourcePaths = C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\OFL.txt,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Black.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-BlackItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Bold.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-BoldItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-ExtraBold.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-ExtraBoldItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-ExtraLight.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-ExtraLightItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Italic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Light.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-LightItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Medium.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-MediumItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Regular.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-SemiBold.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-SemiBoldItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-Thin.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Assets\Fonts\Poppins\Poppins-ThinItalic.ttf,C:\Users\amirg\Downloads\Extrava(3)\UI\Controls\Button\ButtonStyles.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Controls\TextBox\TextBox.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Layouts\Presenter\Presenter.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Resources\Conditions.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Resources\Fonts.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Resources\ThemeDark.axaml,C:\Users\amirg\Downloads\Extrava(3)\UI\Universal\TopLevel.axaml,C:\Users\amirg\Downloads\Extrava(3)\XAML\Controls\Match.axaml
+build_property.AvaloniaMainPackageVersion = 12.1.2
+build_property.AvaloniaPreviewerNetCoreToolPath = C:\Users\amirg\.nuget\packages\avalonia\12.1.2\buildTransitive\\..\tools\net8.0\designer\Avalonia.Designer.HostApp.dll
+build_property.AvaloniaResourcePaths = H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\OFL.txt,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Black.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-BlackItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Bold.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-BoldItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-ExtraBold.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-ExtraBoldItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-ExtraLight.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-ExtraLightItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Italic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Light.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-LightItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Medium.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-MediumItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Regular.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-SemiBold.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-SemiBoldItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-Thin.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Assets\Fonts\Poppins\Poppins-ThinItalic.ttf,H:\Projects\Nex\StaffUI\Extrava\UI\Controls\Button\ButtonStyles.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Controls\TextBox\TextBox.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Layouts\Presenter\Presenter.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Resources\Conditions.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Resources\Fonts.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Resources\ThemeDark.axaml,H:\Projects\Nex\StaffUI\Extrava\UI\Universal\TopLevel.axaml,H:\Projects\Nex\StaffUI\Extrava\XAML\Controls\Match.axaml
 build_property.TargetFramework = net10.0
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
@@ -23,32 +22,32 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Extrava
-build_property.ProjectDir = C:\Users\amirg\Downloads\Extrava(3)\
+build_property.ProjectDir = H:\Projects\Nex\StaffUI\Extrava\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Controls/Button/ButtonStyles.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Controls/Button/ButtonStyles.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Controls/TextBox/TextBox.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Controls/TextBox/TextBox.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Layouts/Presenter/Presenter.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Layouts/Presenter/Presenter.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Resources/Conditions.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Resources/Conditions.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Resources/Fonts.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Resources/Fonts.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Resources/ThemeDark.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Resources/ThemeDark.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/UI/Universal/TopLevel.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/UI/Universal/TopLevel.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/amirg/Downloads/Extrava(3)/XAML/Controls/Match.axaml]
+[H:/Projects/Nex/StaffUI/Extrava/XAML/Controls/Match.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

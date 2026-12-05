@@ -13,10 +13,10 @@
     <SourceRoot Include="C:\Users\amirg\.nuget\packages\" />
   </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Import Project="$(NuGetPackageRoot)avalonia\12.2.1\buildTransitive\Avalonia.props" Condition="Exists('$(NuGetPackageRoot)avalonia\12.2.1\buildTransitive\Avalonia.props')" />
+    <Import Project="$(NuGetPackageRoot)avalonia\12.1.2\buildTransitive\Avalonia.props" Condition="Exists('$(NuGetPackageRoot)avalonia\12.1.2\buildTransitive\Avalonia.props')" />
   </ImportGroup>
   <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <PkgAvalonia_BuildServices Condition=" '$(PkgAvalonia_BuildServices)' == '' ">C:\Users\amirg\.nuget\packages\avalonia.buildservices\12.0.0</PkgAvalonia_BuildServices>
-    <PkgAvalonia Condition=" '$(PkgAvalonia)' == '' ">C:\Users\amirg\.nuget\packages\avalonia\12.2.1</PkgAvalonia>
+    <PkgAvalonia_BuildServices Condition=" '$(PkgAvalonia_BuildServices)' == '' ">C:\Users\amirg\.nuget\packages\avalonia.buildservices\11.3.2</PkgAvalonia_BuildServices>
+    <PkgAvalonia Condition=" '$(PkgAvalonia)' == '' ">C:\Users\amirg\.nuget\packages\avalonia\12.1.2</PkgAvalonia>
   </PropertyGroup>
 </Project>

@@ -16,7 +16,7 @@ using System.Reflection;
     "ue operators, media-query-style conditions and a Match/Case/Else switch — all as" +
     " markup extensions."))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.1.0+1c2c912fe8a0574818f503cf92cfbc69142f4ca5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Extrava")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Extrava")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.1.0.0")]
