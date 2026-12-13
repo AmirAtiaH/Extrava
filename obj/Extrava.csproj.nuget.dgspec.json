@@ -15,12 +15,14 @@
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "configFilePaths": [
-          "C:\\Users\\amirg\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\amirg\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -49,12 +51,12 @@
           "dependencies": {
             "Avalonia": {
               "target": "Package",
-              "version": "[12.1.2, )",
+              "version": "[12.2.1, )",
               "versionCentrallyManaged": true
             }
           },
           "centralPackageVersions": {
-            "Avalonia": "12.1.2",
+            "Avalonia": "12.2.1",
             "Avalonia.Desktop": "12.1.2",
             "Avalonia.Headless.XUnit": "12.1.2",
             "Microsoft.NET.Test.Sdk": "17.14.0",
