@@ -1,20 +1,128 @@
-## .NET
-bin/
-obj/
+# ==============================================================================
+# Avalonia / .NET / C# GitIgnore
+# ==============================================================================
+
+## Build results & intermediate outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Aa]rtifacts/
 artifacts/
-*.user
-*.suo
+out/
+publish/
+*.nupkg
+*.snupkg
+*.binlog
+*.cache
+*.[Cc]ache
+!*.[Cc]ache/
+
+## Visual Studio & Rider & VS Code
 .vs/
 .vscode/
 .idea/
+*.sln.iml
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.sln.docstates
+*.rsuser
 *.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+.ionide/
+.localhistory/
 
-## NuGet
-*.nupkg
-*.snupkg
-packages/
+## NuGet & Paket & Native/Publish artifacts
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+.paket/paket.exe
+paket-files/
+*.appx
+*.appxbundle
+*.appxupload
+*.msix
+*.msixbundle
+*.msi
+*.cab
+*.dmg
+*.pkg
+*.ipa
+*.apk
+*.aab
 
-## Build outputs
-TestResults/
-[Ll]og/
-[Ll]ogs/
+## Avalonia / XAML / Source Generators noise
+*.xaml.cs.tmp
+*.g.cs
+*.g.i.cs
+*.AssemblyInfo.cs
+*.GlobalUsings.g.cs
+
+## Test results & coverage & benchmarks
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResult.xml
+*.VisualState.xml
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+OpenCover/
+
+## Secrets, certs & local configs
+*.pfx
+*.p12
+*.snk
+*.key
+*.publishsettings
+*.azurePubxml
+*.pubxml
+*.publishproj
+PublishScripts/
+appsettings.*.json
+!appsettings.Example.json
+!appsettings.Template.json
+
+## OS junk files
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+*.stackdump
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux / Temp
+*~
+~$*
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.log
